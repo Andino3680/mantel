@@ -1,0 +1,314 @@
+:root {
+  --tinta: #3a1d14;
+  --aji: #f5b81f;
+  --remolacha: #9b1b4a;
+  --hule: #8fd3c4;
+  --papel: #fffefa;
+  --regla: #c8d9d6;
+  --margen: clamp(1rem, 5.5vw, 5rem);
+  --titulo: "Sansita", "Trebuchet MS", sans-serif;
+}
+
+* { box-sizing: border-box; }
+body, p, h1, h2, h3, ol, dl, dd, fieldset, legend { margin: 0; }
+body {
+  color: var(--tinta);
+  background: white;
+  font: 400 18px/1.5 "Chivo", Arial, sans-serif;
+}
+h1, h2, h3, .marca {
+  font: 800 1em/1.06 var(--titulo);
+  letter-spacing: -.025em;
+}
+h2 { font-size: clamp(2.25rem, 4vw, 3.5rem); }
+h3 { font-size: 1.68rem; font-weight: 700; }
+a { color: inherit; text-decoration: none; }
+button, input { font: inherit; color: inherit; margin: 0; }
+button, summary, .comanda label, input[type="radio"] { cursor: pointer; }
+:focus-visible { outline: 3px solid #1445a6; outline-offset: 3px; }
+.ancho { max-width: 1440px; margin-inline: auto; padding-inline: var(--margen); }
+.solo-lectura, .salto:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.salto:focus { outline-offset: -3px;
+  position: fixed;
+  left: 10px;
+  top: 10px;
+  z-index: 3;
+  padding: .7rem 1rem;
+  background: white;
+}
+
+.aviso {
+  background: var(--tinta);
+  color: white;
+  font-size: .9rem;
+  text-align: center;
+  padding: .4rem 1rem;
+}
+.aviso strong { color: #ffcf57; }
+.cabecera, nav, .marca { display: flex; align-items: center; }
+.cabecera { min-height: 82px; justify-content: space-between; }
+.marca { font-size: 2rem; gap: .48rem; }
+nav { gap: clamp(1.2rem, 3.2vw, 3.2rem); font-weight: 500; }
+nav a { display: grid; align-items: center; min-height: 44px; }
+nav a:hover { text-decoration: underline 2px var(--remolacha); text-underline-offset: 6px; }
+
+/* El tamaño del mantel es independiente del de los platos. */
+.mesa { position: relative; overflow: hidden; background: var(--hule); }
+.estampado { position: absolute; inset: 0; opacity: .35; pointer-events: none; }
+.escena {
+  position: relative;
+  max-width: 1440px;
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(390px, 33vw, 468px);
+  gap: 1.3vw;
+  padding-right: var(--margen);
+}
+.puesto { min-width: 0; display: flex; flex-direction: column; }
+.intro { padding: clamp(40px, 4vw, 70px) 0 0 var(--margen); }
+h1 { font-size: min(6.1vw, 5.5rem); letter-spacing: -.04em; }
+.intro p {
+  font-size: clamp(18px, 1.5vw, 21px);
+  line-height: 1.4;
+  max-width: min(27em, 72%);
+  margin-top: .86rem;
+}
+.servicio {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 840 / 610;
+  margin-block: 11.5% auto;
+}
+.cubiertos, .pieza, .pieza > *, .modelos { position: absolute; }
+.cubiertos, .pieza > * { inset: 0; width: 100%; height: 100%; }
+.cubiertos { overflow: visible; }
+.sombra-tela { filter: drop-shadow(3px 6px 3px #42321440); }
+.metal { filter: drop-shadow(4px 6px 2px #36281d50); }
+.pieza { aspect-ratio: 1; filter: drop-shadow(5px 10px 5px #21352a40); }
+.fuerte { width: 67%; left: 20%; top: 12%; }
+.tazon { width: 43%; left: -4%; top: -11%; }
+.bebida { width: 28%; left: 65%; top: -13%; }
+.pieza img { opacity: 0; }
+.pieza img.servido { opacity: 1; }
+.pieza:has(.servido) svg { visibility: hidden; }
+@media (prefers-reduced-motion: no-preference) {
+  .servido.nuevo { animation: posar 230ms ease-out; }
+}
+@keyframes posar {
+  from { transform: translateY(-10px) scale(1.04) rotate(-2deg); }
+  to { transform: none; }
+}
+
+/* La tira perforada deja ver el hule a través de los agujeros. */
+html:not(.con-js) :is(#opciones, .accion) { display: none; }
+.comanda {
+  position: relative;
+  align-self: center;
+  margin: 3.75rem 0 2.75rem;
+  padding: 0 clamp(22px, 2.35vw, 36px) 1.5rem;
+  background: var(--papel);
+  box-shadow: 0 1px #b6ae98, 1px 4px #f4f2e9, 1px 5px #b6ae98, -1px 8px #fffdf5;
+  filter: drop-shadow(3px 7px 4px #2f291c38) drop-shadow(0 1px 1px #34271829);
+  transform: rotate(.8deg);
+  font-size: 17px;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+.perforado { position: absolute; left: 0; bottom: calc(100% - 1px); }
+.comanda h2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: .36rem 0 .7rem;
+  font-size: 2.15rem;
+  text-align: center;
+}
+.comanda h2 svg { width: 17%; max-width: 68px; color: var(--remolacha); }
+fieldset, legend { min-width: 0; border: 0; padding: 0; }
+fieldset + fieldset { margin-top: .32rem; }
+legend, .cantidad > label {
+  font: 700 1.42rem/1.2 var(--titulo);
+  color: var(--remolacha);
+}
+legend:not(.solo-lectura) { float: left; width: 100%; display: flex; align-items: center; gap: .75rem; }
+legend:not(.solo-lectura)::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid var(--regla);
+}
+.comanda label {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  gap: .65rem;
+  padding-block: 1px;
+  clear: both;
+}
+.comanda label:hover span { text-decoration: underline; text-underline-offset: 3px; }
+.comanda label b { margin-left: auto; font-weight: 500; }
+input[type="radio"] {
+  appearance: none;
+  flex: none;
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  border: 2px solid #89766c;
+  background: var(--papel);
+}
+input[type="radio"]:checked {
+  border-color: var(--remolacha);
+  background: var(--remolacha);
+  box-shadow: inset 0 0 0 3px var(--papel);
+}
+input:checked ~ span, .comanda input:checked ~ b { -webkit-text-stroke: .55px currentColor; }
+.cantidad, .contador, .modo, .cuenta, #enviar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.cantidad { border-top: 1px solid var(--regla); margin-top: .3rem; padding-top: .6rem; }
+.contador {
+  border: 1.5px solid var(--tinta);
+  border-radius: 6px;
+  background: white;
+}
+.contador button, #cantidad {
+  width: 44px;
+  height: 44px;
+  background: none;
+  border: 0;
+  text-align: center;
+  font-weight: 700;
+  padding: 0;
+}
+.contador button { font-size: 1.45rem; }
+.contador button[aria-disabled="true"] { color: #998d83; cursor: default; }
+.contador button:enabled:hover { background: #ffedbc; }
+#cantidad { appearance: textfield; border-inline: 1px solid var(--regla); border-radius: 0; }
+#cantidad::-webkit-inner-spin-button, #cantidad::-webkit-outer-spin-button { appearance: none; }
+.modo { flex-wrap: wrap; column-gap: 8px; margin-block: .28rem .4rem; }
+.cuenta {
+  border-top: 2px dashed #b5aca0;
+  padding-block: .72rem .95rem;
+  font: 700 1.6rem/1.1 var(--titulo);
+}
+.cuenta small { display: block; font: 400 .86rem/1.35 "Chivo", Arial, sans-serif; }
+#total { font-size: 1.85rem; font-weight: 800; white-space: nowrap; }
+#enviar {
+  background: var(--remolacha);
+  color: white;
+  border-radius: 7px;
+  justify-content: center;
+  gap: .6rem;
+  min-height: 56px;
+  text-align: center;
+  font-weight: 700;
+  padding: .7rem;
+}
+#enviar svg { flex: none; }
+#enviar:hover { background: #791137; }
+
+/* Carta y consultas */
+main > .ancho { padding-block: clamp(3rem, 5vw, 5rem); }
+.carta > p { margin-top: .8rem; }
+.columnas {
+  margin-top: 2.25rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(2rem, 4vw, 4rem);
+  padding: 0;
+}
+.carta h3 { color: var(--remolacha); padding-bottom: .8rem; border-bottom: 2px solid var(--tinta); }
+dt { display: flex; flex-wrap: wrap; gap: 0 .6rem; justify-content: space-between; margin-top: 1.25rem; font-weight: 700; }
+dt span { white-space: nowrap; font-variant-numeric: tabular-nums; }
+dd { margin-top: .25rem; font-size: 17px; }
+.alergias { padding-top: 1.5rem; font-weight: 500; }
+.pasos { background: #e4f5f0; }
+.pasos ol { list-style: none; counter-reset: paso; }
+.pasos li { display: flex; gap: 1rem; counter-increment: paso; }
+.pasos li::before {
+  content: counter(paso);
+  flex: none;
+  text-align: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--aji);
+  font: 800 1.6rem/44px var(--titulo);
+}
+.preguntas { display: grid; grid-template-columns: 1fr 2fr; gap: 2rem; }
+details { border-bottom: 1px solid #bcb5ad; }
+summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  list-style: none;
+  padding: 1.2rem 0;
+  font-weight: 700;
+}
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; color: var(--remolacha); font-size: 1.6rem; line-height: 1; }
+details[open] summary::after { content: "−"; }
+details p { padding: 0 1.8rem 1.2rem 0; }
+footer { background: var(--tinta); color: white; font-size: 1rem; padding-block: 2.5rem; }
+footer p { max-width: 83ch; }
+footer p + p { margin-top: .65rem; }
+
+@media (min-width: 921px) and (max-width: 1140px) {
+  .escena { padding-right: 3vw; gap: 0; }
+  .intro { padding-top: 4rem; margin-bottom: 21%; }
+  .intro p { max-width: 90%; }
+  .servicio { margin-block: auto; }
+  .tazon { width: 50%; top: -22%; }
+  .bebida { width: 34%; left: 62%; top: -25%; }
+}
+@media (max-width: 920px) {
+  .escena { display: block; max-width: 740px; padding: 0 0 2rem; }
+  .intro { padding: 2rem var(--margen) 0; }
+  h1 { font-size: clamp(2rem, 9.4vw, 4.25rem); }
+  .intro p { max-width: 29em; margin-top: .7rem; }
+  .servicio { margin-block: 13% 6%; }
+  .comanda {
+    margin: 0 var(--margen);
+    padding-inline: clamp(16px, 5vw, 40px);
+    transform: none;
+  }
+  .columnas, .preguntas { grid-template-columns: 1fr; gap: 1.75rem; }
+  .modo { justify-content: flex-start; column-gap: 2rem; }
+}
+@media (max-width: 720px) {
+  .aviso { font-size: .82rem; }
+  .cabecera { flex-direction: column; padding-top: .55rem; }
+  .marca { font-size: 1.7rem; }
+  .marca img { width: 41px; height: 41px; }
+  nav { font-size: 1rem; gap: clamp(.9rem, 6vw, 2rem); }
+  .estampado { width: 142.86%; height: 142.86%; transform: scale(.7); transform-origin: top left; }
+  .intro p { font-size: 17px; }
+  .modo { justify-content: space-between; column-gap: 8px; }
+  .pieza { filter: drop-shadow(3px 5px 3px #21352a40); }
+}
+@media (max-width: 420px) {
+  .aviso strong { display: block; }
+  :root { --margen: 1rem; }
+  .comanda { padding-inline: 1rem; }
+  .comanda label { gap: .48rem; }
+  .modo, #enviar { font-size: 1rem; }
+  #enviar { gap: .42rem; padding-inline: .4rem; }
+  #total { font-size: 1.55rem; }
+  .cuenta small { font-size: .8rem; }
+}
+@media (forced-colors: active) {
+  input[type="radio"] { appearance: auto; }
+  .contador button, #enviar { border: 1px solid ButtonText; }
+}
+
+.cantidad small { font: 400 .8rem/1.2 Chivo, sans-serif; color: var(--tinta); }
+@media (max-width: 720px) { nav { flex-wrap: wrap; justify-content: center; } }

@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="es-EC">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arme su almuerzo en Loja | Mantel de Hule, demo</title>
+  <meta name="description" content="Demo de un restaurante ficticio de Loja, Ecuador. Combine sopa, segundo y bebida, vea el total y prepare su pedido por WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_EC">
+  <meta property="og:title" content="Mantel de Hule | Demo de almuerzos en Loja">
+  <meta property="og:description" content="Arme su almuerzo y prepare un pedido por WhatsApp en este restaurante ficticio de Loja, Ecuador.">
+  <link rel="canonical" href="https://andino3680.github.io/mantel/">
+  <meta property="og:url" content="https://andino3680.github.io/mantel/">
+  <meta property="og:image" content="https://andino3680.github.io/mantel/compartir.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mesa con mantel de hule, sopa, segundo y bebida, junto a la comanda para armar el almuerzo">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="script.js"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;500;700&amp;family=Sansita:wght@700;800&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "url": "https://andino3680.github.io/mantel/",
+      "name": "Mantel de Hule — Arme su almuerzo",
+      "description": "Demostración de un restaurante ficticio de almuerzos en Loja, Ecuador.",
+      "inLanguage": "es-EC"
+    }
+  </script>
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <header>
+    <p class="aviso"><strong>Web de demostración.</strong> Mantel de Hule es un restaurante ficticio.</p>
+    <div class="ancho cabecera">
+      <a class="marca" href="#contenido"><img src="favicon.svg" alt="" width="52" height="52">Mantel de Hule</a>
+      <nav aria-label="Principal">
+        <a href="#carta">La carta</a>
+        <a href="#como-pedir">Cómo pedir</a>
+        <a href="#preguntas">Preguntas</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="mesa" aria-labelledby="titulo">
+      <!-- Baldosa de hule. Las dos ramas alternan al repetir el rombo. -->
+      <svg class="estampado" width="100%" height="100%" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <g id="rama">
+            <path d="M-21 28Q2 12 3-11Q5-24 18-34M2-8Q-6-18-19-21M3-10Q13-16 26-12" fill="none" stroke="#367f70" stroke-width="2.3"/>
+            <path d="M2-8Q-28-6-31-33Q-5-35 2-8M6-20Q4-37 31-40Q26-22 6-20M6-8Q25-19 35 1Q16 7 6-8" fill="#479985"/>
+            <path d="M-26-29L-3-11M11-24L26-37M11-8L30-1" stroke="#c3ead5" stroke-width="1.7"/>
+            <path d="M-3-6C6-13 10-8 11-3C25 7 7 33-11 32Q-23 40-23 28C-31 15-21-4-3-6Z" fill="#f6e88b" stroke="#619f76" stroke-width="1.8"/>
+            <path d="M-18 14Q-14 3-6 1" stroke="#fffce3" stroke-width="4" stroke-linecap="round" fill="none"/>
+            <path d="M3 19l2-3M-3 24l2-2M5 10l1-2" stroke="#9da95f" stroke-width="2.6" stroke-linecap="round"/>
+          </g>
+          <pattern id="hule" width="196" height="184" patternUnits="userSpaceOnUse" x="-15" y="26">
+            <path d="M0 92L98 0L196 92L98 184Z" fill="none" stroke="#58a997" stroke-width="3"/>
+            <path d="M0 84L89 0M107 0L196 84M196 100L107 184M89 184L0 100M9 92L98 8L187 92L98 176Z" stroke="#cff4e2" stroke-width="2.4" stroke-dasharray="5 5" fill="none"/>
+            <use href="#rama" transform="translate(98 94) rotate(12)"/>
+            <g id="esquina">
+              <use href="#rama" transform="scale(-.86 .86) rotate(-17)"/>
+            </g>
+            <use href="#esquina" x="196"/><use href="#esquina" y="184"/><use href="#esquina" x="196" y="184"/>
+            <g id="flor" fill="#e3f4d5">
+              <path d="M0-2Q-10-15 0-17Q10-15 0-2M2 0Q15-10 17 0Q15 10 2 0M0 2Q10 15 0 17Q-10 15 0 2M-2 0Q-15 10-17 0Q-15-10-2 0"/>
+              <circle r="3.6" fill="#438d7e"/>
+            </g>
+            <use href="#flor" x="98"/><use href="#flor" x="98" y="184"/><use href="#flor" y="92"/><use href="#flor" x="196" y="92"/>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#hule)"/>
+      </svg>
+
+      <div class="escena">
+        <div class="puesto">
+          <div class="intro">
+            <h1 id="titulo">Arme su almuerzo</h1>
+            <p>Elija sopa, segundo y bebida. El pedido se escribe solo y usted lo envía por WhatsApp.</p>
+          </div>
+          <div class="servicio">
+            <svg class="cubiertos" viewBox="0 0 840 610" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+              <!-- Servilleta doblada, con orillo tejido y pespuntes. -->
+              <defs>
+                <pattern id="lino" width="7" height="7" patternUnits="userSpaceOnUse">
+                  <path d="M0 1H7M1 0V7" stroke="#fff3ae" stroke-width=".8"/>
+                  <path d="M0 5H7M5 0V7" stroke="#bb610b" stroke-width=".5"/>
+                </pattern>
+                <g id="orillo" fill="none" stroke="#fff8cd">
+                  <path d="M0 0H249M0 20H249" stroke-width="3"/>
+                  <path d="M0 10H249" stroke-width="9"/>
+                  <path d="M0 10H249" stroke="#b94736" stroke-width="3.4"/>
+                  <path d="M0 10H249" stroke-width="1.7" stroke-dasharray="2 5"/>
+                </g>
+              </defs>
+              <g class="sombra-tela" transform="translate(-9 253) rotate(10 121 190)">
+                <path d="M-6 2L231-12Q238-13 239-4L260 377L9 384Z" fill="#cd7919" stroke="#9e601d" stroke-width="2"/>
+                <path d="M3 13L245 0L255 367L9 379Z" fill="#ffe39a" stroke="#d99319" stroke-width="2"/>
+                <path d="M1 2Q35-1 76 2L241 1Q249 1 249 10L246 157Q244 226 249 305L248 368Q173 365 99 369L1 367Q-5 359-2 323L1 184Q-3 80 1 2Z" fill="#f5b81f" stroke="#be7d18" stroke-width="1.5"/>
+                <path d="M1 2H248V368H1Z" fill="url(#lino)" opacity=".49"/>
+                <path d="M5 6L9 267L2 327M13 362Q135 365 243 360L240 172L246 60" fill="none" stroke="#df921c" stroke-width="5"/>
+                <path d="M11 6L12 354H237L239 11Z" fill="none" stroke="#fff0a0" stroke-width="1.6" stroke-dasharray="5 3"/>
+                <use href="#orillo" y="29"/><use href="#orillo" y="294"/>
+                <path d="M99 2L132 3L114 364L91 365Q118 254 99 2" fill="#e1931c" opacity=".36"/>
+                <path d="M133 7Q116 168 117 361M20 3Q15 170 22 242" stroke="#ffda65" stroke-width="3" fill="none"/>
+                <path d="M210 365L248 334L248 367Z" fill="#bd691b"/>
+                <path d="M210 365Q231 355 239 334L247 324L233 369Z" fill="#ffe592" stroke="#d68a14" stroke-width="1.5"/>
+              </g>
+              <!-- Acero pulido. Las franjas siguen el perfil de cada pieza. -->
+              <defs>
+                <g id="mango">
+                  <path d="M-8 0C-5 48-10 94-17 156C-20 187 20 187 17 156C11 96 5 49 8 0Z" fill="#c0cecd" stroke="#4a4b40" stroke-width="2.2"/>
+                  <path d="M-7 1Q-3 46-14 151Q-17 170-3 174Q-9 168-7 153Q0 67-3 1Z" fill="#fff"/>
+                  <path d="M3 0Q0 56 10 154Q13 169-2 176Q19 172 15 153Q4 59 7 0Z" fill="#758888"/>
+                  <path d="M6 49Q8 93 15 150M-10 168Q-3 179 8 171" stroke="#fafff2" stroke-width="1.8" fill="none"/>
+                  <path d="M-4 73Q-2 110-7 144M3 78L7 136" stroke="#93a6a5" stroke-width="1.5" fill="none"/>
+                  <path d="M0 163Q-7 160-9 151Q0 152 0 163Q8 159 9 151Q2 151 0 163M0 155Q-5 147 0 141Q5 147 0 155" fill="#667877"/>
+                  <path d="M-9 161Q0 174 9 161M-6 13L6 13M-6 17H6" stroke="#758584" stroke-width="1.8" fill="none"/>
+                  <path d="M-9 164Q0 177 9 164M-6 15H6" stroke="white" stroke-width="1.5" fill="none"/>
+                </g>
+              </defs>
+              <g class="metal" transform="translate(85 309) rotate(10)">
+                <use href="#mango" y="108"/>
+                <path d="M-8 110Q-8 95-19 85Q-30 75-25 34L-21 2Q-20-3-18 2L-17 57Q-15 65-12 57L-9 1Q-7-3-6 1L-3 58Q0 65 3 58L6 1Q7-3 9 1L12 57Q15 65 17 57L18 2Q20-3 21 2L25 34Q30 75 19 85Q8 95 8 110" fill="#d3dedc" stroke="#464e46" stroke-width="2.2"/>
+                <path d="M-21 17Q-28 68-18 80L-6 92Q-17 77-17 66ZM-7 9L-10 59L-5 68ZM7 7L5 62L9 57Z" fill="white"/>
+                <path d="M20 17Q29 69 16 85Q5 95 6 109L1 109Q0 91 12 80Q22 69 20 17M-12 63Q-4 84 0 86L-5 65" fill="#7e9394"/>
+                <path d="M-6 107L-4 83M13 69L6 83M-18 71L-12 78" stroke="#fcfff9" stroke-width="2.6"/>
+              </g>
+              <g class="metal" transform="translate(165 298) rotate(9)">
+                <use href="#mango" y="128"/>
+                <path d="M8 130Q11 61 8 6Q7-5 0 2C-22 27-27 80-24 114Q-24 123-8 124L-8 130Z" fill="#d4dddd" stroke="#484f45" stroke-width="2.2"/>
+                <path d="M3 5Q-18 29-21 102L-12 87Z" fill="#fff"/>
+                <path d="M6 11Q4 74-17 118L5 122Z" fill="#93a6a6"/>
+                <path d="M5 43L4 117L-11 116Q0 83 5 43" fill="#becbca"/>
+                <path d="M-21 108L-7 91M-21 114L-5 94M6 7V109" stroke="white" stroke-width="1.8"/>
+              </g>
+              <g class="metal" transform="translate(789 187) rotate(7)">
+                <use href="#mango" y="127"/>
+                <path d="M-8 129Q-7 114-23 104C-68 74-30-2 0 0C31-2 66 74 23 104Q7 114 8 129" stroke="#434e47" stroke-width="2.3" fill="#dfe7e4"/>
+                <path d="M0 6C-28 10-52 75-22 98C-4 111 16 105 27 89C50 55 20 7 0 6" fill="#96adae"/>
+                <path d="M-5 9Q-35 35-29 67Q-26 87-9 97Q-43 87-33 46Q-24 15-5 9M6 125L3 111L6 106L12 103L5 115" fill="#fff"/>
+                <path d="M-5 11C6 2 31 24 33 60Q32 89 8 99Q23 84 13 58Q5 38-11 41Q-24 41-26 55Q-25 29-5 11" fill="#bccccc"/>
+                <path d="M4 14Q20 19 25 44L17 37Q14 25 4 14M27 52Q31 69 23 79L24 62" fill="#fafefa"/>
+                <path d="M-20 95Q-1 111 19 94M-5 126Q-5 113-19 105" fill="none" stroke="#6b8182" stroke-width="2"/>
+              </g>
+            </svg>
+            <!-- La loza conserva la composición mientras falta una ilustración. -->
+            <svg class="modelos" width="0" height="0" aria-hidden="true">
+              <defs>
+                <g id="loza">
+                  <circle cx="200" cy="203" r="188" fill="#b6c6ba"/>
+                  <circle cx="200" cy="199" r="188" fill="#fff" stroke="#e3eae4" stroke-width="3"/>
+                  <circle cx="200" cy="199" r="179" stroke="#397b72" stroke-width="3" fill="none"/>
+                  <circle cx="200" cy="199" r="173" stroke="#75b5a7" stroke-width="1.8" stroke-dasharray="2 5" fill="none"/>
+                  <circle cx="200" cy="199" r="139" fill="#e0eae7"/>
+                  <circle cx="202" cy="203" r="136" fill="#f9fbf9"/>
+                  <path d="M98 281A134 134 0 0 0 320 261" stroke="#fff" fill="none" stroke-width="5"/>
+                  <use href="#rama" transform="translate(200 201) scale(1.2)" opacity=".7"/>
+                </g>
+                <g id="vaso">
+                  <circle cx="200" cy="200" r="179" fill="#effffc" fill-opacity=".4" stroke="#477c72" stroke-width="7"/>
+                  <circle cx="200" cy="200" r="172" fill="none" stroke="white" stroke-width="10"/>
+                  <circle cx="200" cy="200" r="140" fill="none" stroke="#f2fffc" stroke-width="42" stroke-dasharray="12 20" opacity=".65"/>
+                  <circle cx="200" cy="200" r="121" fill="none" stroke="#6ba596" stroke-width="8"/>
+                  <path d="M43 179A155 155 0 0 1 168 45M309 315Q336 291 348 256" stroke="white" fill="none" stroke-width="16" stroke-linecap="round"/>
+                </g>
+              </defs>
+            </svg>
+            <div class="pieza fuerte">
+              <svg viewBox="0 0 400 400" aria-hidden="true"><use href="#loza"/></svg>
+              <img id="segundo" src="platos/cecina.svg" width="400" height="400" alt="Cecina con yuca y curtido">
+            </div>
+            <div class="pieza tazon">
+              <svg viewBox="0 0 400 400" aria-hidden="true"><use href="#loza"/></svg>
+              <img id="sopa" src="platos/repe.svg" width="400" height="400" alt="Repe lojano">
+            </div>
+            <div class="pieza bebida">
+              <svg viewBox="0 0 400 400" aria-hidden="true"><use href="#vaso"/></svg>
+              <img id="bebida" src="platos/horchata.svg" width="400" height="400" alt="Horchata lojana de hierbas">
+            </div>
+          </div>
+        </div>
+
+        <form class="comanda" aria-labelledby="pedido">
+          <svg class="perforado" width="100%" height="24" aria-hidden="true">
+            <defs>
+              <pattern id="papel" width="26" height="24" patternUnits="userSpaceOnUse">
+                <path fill="#fffefa" fill-rule="evenodd" d="M0 1L4 2L8 0L13 2L21 1L26 1V24H0ZM13 7a4.5 4.5 0 1 0 0 9a4.5 4.5 0 1 0 0-9"/>
+                <path d="M8.6 12A4.5 4.5 0 0 0 17.4 12" fill="none" stroke="#c5c0ae" stroke-width="1.6"/>
+              </pattern>
+            </defs>
+            <rect width="100%" height="24" fill="url(#papel)"/>
+          </svg>
+          <h2 id="pedido">
+            <svg viewBox="0 0 64 28" aria-hidden="true">
+              <g id="ramito" fill="currentColor">
+                <path d="M2 16Q28 13 60 16Q45 17 2 16M21 15Q26 5 40 4Q34 15 21 15M37 15Q42 6 52 8Q46 15 37 15M29 16Q44 16 48 25Q34 25 29 16M16 16Q28 16 30 22Q23 23 16 16"/>
+                <circle cx="57" cy="11" r="2.6"/><circle cx="54" cy="21" r="2"/>
+              </g>
+            </svg>
+            Comanda
+            <svg viewBox="0 0 64 28" aria-hidden="true"><use href="#ramito" transform="translate(64 0) scale(-1 1)"/></svg>
+          </h2>
+          <div id="opciones">
+            <fieldset>
+              <legend>Sopa</legend>
+              <label><input type="radio" name="sopa" value="repe" checked><span>Repe lojano</span></label>
+              <label><input type="radio" name="sopa" value="arveja"><span>Arveja con guineo</span></label>
+              <label><input type="radio" name="sopa" value="caldo"><span>Caldo de gallina</span></label>
+            </fieldset>
+            <fieldset>
+              <legend>Segundo</legend>
+              <label><input type="radio" name="segundo" value="cecina" data-centavos="550" checked><span>Cecina con yuca y curtido</span><b>5,50</b></label>
+              <label><input type="radio" name="segundo" value="seco" data-centavos="450"><span>Seco de pollo con arroz y maduro</span><b>4,50</b></label>
+              <label><input type="radio" name="segundo" value="menestra" data-centavos="400"><span>Menestra de lenteja con arroz y maduro, sin carne</span><b>4,00</b></label>
+            </fieldset>
+            <fieldset>
+              <legend>Bebida</legend>
+              <label><input type="radio" name="bebida" value="horchata" checked><span>Horchata lojana de hierbas</span></label>
+              <label><input type="radio" name="bebida" value="mora"><span>Jugo de mora</span></label>
+              <label><input type="radio" name="bebida" value="cafe"><span>Café filtrado</span></label>
+            </fieldset>
+            <div class="cantidad">
+              <label for="cantidad">Cantidad <small>de 1 a 10</small></label>
+              <div class="contador">
+                <button type="button" id="menos" aria-label="Quitar un almuerzo">−</button>
+                <input id="cantidad" type="number" inputmode="numeric" min="1" max="10" step="1" value="1" required>
+                <button type="button" id="mas" aria-label="Añadir un almuerzo">+</button>
+              </div>
+            </div>
+            <fieldset class="modo">
+              <legend class="solo-lectura">¿Dónde desea comer?</legend>
+              <label><input type="radio" name="modo" value="aqui" checked><span>Para comer aquí</span></label>
+              <label><input type="radio" name="modo" value="llevar"><span>Para llevar</span></label>
+            </fieldset>
+            <div class="cuenta">
+              <div><span id="nombre-total">Total</span> <small>Precios de ejemplo</small></div>
+              <output id="total" aria-labelledby="nombre-total" aria-live="polite" aria-atomic="true">USD 5,50</output>
+            </div>
+          </div>
+          <!-- [PENDIENTE] Incorporar el número cuando esté disponible. -->
+          <a id="enviar" href="https://wa.me/?text=Hola%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener noreferrer">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" d="M12 1a11 11 0 1 1-5.23 20.68L1 23.22l1.56-5.63A11 11 0 0 1 12 1Zm0 2a9 9 0 0 0-7.32 14.24l-.83 3.1 3.2-.86A9 9 0 1 0 12 3Z"/>
+              <path d="M8 6.7q-.6 0-1.2.9c-2.4 3.6 4.5 10.8 8.7 9.9 1.4-.3 2.1-1.4 2.1-2.6l-3-1.6q-.4-.2-.7.2l-1.1 1.2q-2.6-1.1-3.8-3.6l1-1.3q.2-.3 0-.7L9 6.9q-.2-.3-1-.2Z"/>
+            </svg>
+            <span><span class="accion">Enviar pedido por </span>WhatsApp</span>
+          </a>
+        </form>
+      </div>
+    </section>
+
+    <section class="ancho carta" id="carta" aria-labelledby="titulo-carta">
+      <h2 id="titulo-carta">La carta</h2>
+      <p>El precio del segundo incluye una sopa y una bebida.</p>
+      <div class="columnas">
+        <div>
+          <h3>Sopas</h3>
+          <dl>
+            <dt>Repe lojano</dt><dd>Sopa cremosa de guineo verde, quesillo y cilantro.</dd>
+            <dt>Arveja con guineo</dt><dd>Arveja cocida a fuego lento con trozos de guineo verde.</dd>
+            <dt>Caldo de gallina</dt><dd>Caldo de gallina con papa y un toque de cebolla verde.</dd>
+          </dl>
+        </div>
+        <div>
+          <h3>Segundos</h3>
+          <dl>
+            <dt>Cecina <span>USD 5,50</span></dt><dd>Carne de cerdo asada con yuca y curtido de cebolla.</dd>
+            <dt>Seco de pollo <span>USD 4,50</span></dt><dd>Pollo guisado en su salsa con arroz y maduro.</dd>
+            <dt>Menestra de lenteja <span>USD 4,00</span></dt><dd>Lentejas guisadas con arroz y maduro, sin carne.</dd>
+          </dl>
+        </div>
+        <div>
+          <h3>Bebidas</h3>
+          <dl>
+            <dt>Horchata lojana</dt><dd>Infusión de hierbas y flores con un toque de limón.</dd>
+            <dt>Jugo de mora</dt><dd>Moras licuadas con agua y servidas bien frías.</dd>
+            <dt>Café filtrado</dt><dd>Café pasado por filtro y servido caliente.</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="alergias">Si tiene alergias, pregunte antes de pedir.</p>
+    </section>
+
+    <section class="ancho pasos" id="como-pedir" aria-labelledby="titulo-pasos">
+      <h2 id="titulo-pasos">Cómo pedir</h2>
+      <ol class="columnas">
+        <li>Arme su almuerzo en la comanda. Indique cuántos quiere y si son para llevar.</li>
+        <li>Abra WhatsApp con el botón de la comanda, revise el mensaje y envíelo.</li>
+        <li>Espere la respuesta. Le confirmarán la hora por WhatsApp.</li>
+      </ol>
+    </section>
+
+    <section class="ancho preguntas" id="preguntas" aria-labelledby="titulo-preguntas">
+      <h2 id="titulo-preguntas">Preguntas</h2>
+      <div>
+        <details>
+          <summary>¿Puedo pedir varios almuerzos distintos?</summary>
+          <p>Sí. Envíe un mensaje por cada combinación o escriba los cambios en WhatsApp antes de enviar.</p>
+        </details>
+        <details>
+          <summary>¿Hay opción sin carne?</summary>
+          <p>Sí. Elija la menestra de lenteja con arroz y maduro. Si necesita evitar también los caldos de carne, consulte por la sopa.</p>
+        </details>
+        <details>
+          <summary>¿Cómo pago?</summary>
+          <p>La forma de pago se acuerda por WhatsApp al confirmar el pedido.</p>
+        </details>
+        <details>
+          <summary>¿El pedido queda confirmado al enviarlo?</summary>
+          <p>No. El pedido queda confirmado cuando le respondan por WhatsApp.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="ancho">
+      <p><strong>Web de demostración.</strong> Mantel de Hule es un restaurante ficticio de Loja, Ecuador. Precios de ejemplo.</p>
+      <p>Esta página no usa cookies ni guarda su pedido. Las tipografías se cargan desde Google, que recibe la dirección IP de quien la visita. Al enviar, se aplican las condiciones de WhatsApp.</p>
+    </div>
+  </footer>
+</body>
+</html>
