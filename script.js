@@ -35,7 +35,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const mensaje = `Hola, quiero pedir ${n} ${almuerzos} ${destino}: ${menu[0]}, ${menu[1]} y ${menu[2]}. Total: ${importe}.`;
 
     if (total.textContent !== importe) total.textContent = importe;
-    enviar.href = "https://wa.me/?text=" + encodeURIComponent(mensaje);
+    enviar.href = "https://wa.me/593989800199?text=" + encodeURIComponent(mensaje);
     // aria-disabled conserva el foco del teclado al llegar al límite.
     menos.setAttribute("aria-disabled", n === 1);
     mas.setAttribute("aria-disabled", n === 10);

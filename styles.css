@@ -312,3 +312,5 @@ footer p + p { margin-top: .65rem; }
 
 .cantidad small { font: 400 .8rem/1.2 Chivo, sans-serif; color: var(--tinta); }
 @media (max-width: 720px) { nav { flex-wrap: wrap; justify-content: center; } }
+
+.destino { margin: .6rem 0; font-size: .9rem; line-height: 1.35; }
