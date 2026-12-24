@@ -1,0 +1,5 @@
+Chivo: Copyright The Chivo Project Authors (Omnibus-Type).
+Sansita: Copyright The Sansita Project Authors (Omnibus-Type).
+
+Ambas se distribuyen con la SIL Open Font License, versión 1.1:
+https://openfontlicense.org

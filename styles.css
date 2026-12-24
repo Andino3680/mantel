@@ -1,3 +1,22 @@
+@font-face {
+  font-family: "Chivo";
+  src: url("tipos/chivo.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sansita";
+  src: url("tipos/sansita-700.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sansita";
+  src: url("tipos/sansita-800.woff2") format("woff2");
+  font-weight: 800;
+  font-display: swap;
+}
+
 :root {
   --tinta: #3a1d14;
   --aji: #f5b81f;
